@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
 
-df = pd.read_csv(r"C:\Users\OLIVIA SHIBU\Documents\PYTHON\STREAMLIT\Python\phones.csv")
+df = pd.read_csv("phones.csv")
 
 st.sidebar.title("Navigation & Filters")
 
